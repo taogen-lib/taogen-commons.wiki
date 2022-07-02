@@ -17,5 +17,4 @@ Stage two
 - Improving code.
 - Adding more utilities.
 
-## Utilities
 

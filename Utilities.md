@@ -31,7 +31,7 @@ DateUtils
 
 StringCaseUtils
 
-StringCharEncodingUtils
+StringEncodingUtils
 
 StringUtils
 
